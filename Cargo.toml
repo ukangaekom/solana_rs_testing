@@ -1,0 +1,8 @@
+[package]
+name = "solana_rs_testing"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+solana-client = "2.3.7"
+solana-sdk = "2.3.1"
